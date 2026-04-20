@@ -1,0 +1,11 @@
+# Cloudflare Pages 项目配置
+name = "cloudpet-website"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "out"
+
+# 构建命令（可选，在 Cloudflare 控制台设置）
+# build_command = "pnpm build"
+
+# 开发环境
+[dev]
+pages_build_output_dir = ".next"

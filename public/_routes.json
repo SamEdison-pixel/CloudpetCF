@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "routes": [
+    {
+      "src": "/buyer/purchase",
+      "dest": "/buyer/purchase.html"
+    },
+    {
+      "src": "/buyer",
+      "dest": "/buyer.html"
+    },
+    {
+      "src": "/manufacturer",
+      "dest": "/manufacturer.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1.html"
+    }
+  ]
+}

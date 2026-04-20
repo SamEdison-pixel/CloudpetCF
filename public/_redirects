@@ -1,0 +1,20 @@
+# Cloudflare Pages 重定向配置
+# 文件位置: public/_redirects
+
+# 首页
+/ /index.html
+
+# 买家端
+/buyer /buyer/index.html
+/buyer/ /buyer/index.html
+
+# 购买页
+/buyer/purchase /buyer/purchase/index.html
+/buyer/purchase/ /buyer/purchase/index.html
+
+# 厂家端
+/manufacturer /manufacturer/index.html
+/manufacturer/ /manufacturer/index.html
+
+# 404 页面
+/* /404.html 404
